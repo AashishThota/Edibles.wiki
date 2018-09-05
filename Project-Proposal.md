@@ -5,10 +5,21 @@
 
 **Team Members**:
 
-Name: Aashish Thota  Class ID: 51
-Name: Venkata Sai Teja Class ID: 58
-Name: Sri Venkat Sumanth Class ID:44
-Name: Nikhil Shravan Krishna Class ID:45
+Name: Aashish Thota  
+
+Class ID: 51
+
+Name: Venkata Sai Teja 
+
+Class ID: 58
+
+Name: Sri Venkat Sumanth
+
+Class ID:44
+
+Name: Nikhil Shravan Krishna 
+
+Class ID:45
 
 **Project Goal and Objectives:**
 
