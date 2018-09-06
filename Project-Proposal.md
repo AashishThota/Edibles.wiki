@@ -37,5 +37,12 @@ In today's world, people tend a have a very busy and tight schedule. A higher pe
 
 This application first scans the food objects and displays the name of the food item on the scanned object and then the user can select the scanned item to add to the list. Then after recognizing all the available items and adding them to the list the application proposes all the recipes that the user can prepare with the available grocery items. If the user is short of groceries them the application suggest the user with minimum groceries required to prepare a dish. 
 
+**Project Plan ScreenShots**
+
+***
+
+
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/photos/Screenshot%20(16).png?raw=true)
+
 
 
