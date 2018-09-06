@@ -45,4 +45,4 @@ This application first scans the food objects and displays the name of the food 
 ![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/photos/Screenshot%20(16).png?raw=true)
 
 
-
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/photos/Screenshot%20(17).png?raw=true)
