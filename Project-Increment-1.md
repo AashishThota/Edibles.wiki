@@ -1,72 +1,153 @@
-Team Members:
-Name: Aashish Thota
-Class Id: 51
-Name:  Sanka,Nikhil Shravan Krishna
-Class Id: 45
-Name: Sanakkayala,Sri Venkat Sumanth
-Class Id: 44	
-Name: Yerranagula,Venkata Sai Teja
-Class Id: 58
+**Team Members:**
 
-Increment 1: 
+***
+
+
+**Name:** Aashish Thota
+
+**Class Id:** 51
+
+**Name:**  Sanka,Nikhil Shravan Krishna
+
+**Class Id:** 45
+
+**Name:** Sanakkayala,Sri Venkat Sumanth
+
+**Class Id:** 44	
+
+**Name:** Yerranagula,Venkata Sai Teja
+
+**Class Id:** 58
+
+
+**Increment 1: **
+
+***
+
+
 This Project Edibles is all about recognizing Food Ingredients using Image Processing and Machine Learning and asks the user to provide the list of ingredients available with him and then it displays the list of food recipes that the user can cook using those available items. In case if the user is short of items then the application suggests the user to get minimum quantity of items to prepare a food recipe. Apart from that User can also add a food recipe of his own to the application so that it may be useful to the other users.
 In the first Increment, we have designed Welcome Page, Login Page, Register Page and Home Page.
 The User should Login first to Use our application. He can even Login through his Gmail/Google Account or from his Facebook Account. If the User has no credentials to Login In then He can Register in our application Using Register Activity. After User has done with Registration and Login he is directed to the Home Activity Where he is provided with Three Options like Scan, Add Item and Add Recipe.
 Existing Services/ REST API’s:
 
 •	Facebook OAuth Api
-
 •	Google OAuth Api
 •	Google Firebase
 •	Android Studio framework
-Detail Design of Features:
 
- Architecture Diagram:
-Class Diagram:
-Sequence Diagram:
-Testing:
-Unit Test Cases:
-Implementation:
+**Detail Design of Features:**
+
+***
+
+ **Architecture Diagram:**
+
+
+**Class Diagram:**
+
+
+**Sequence Diagram:**
+
+
+**Testing:**
+
+***
+
+**Unit Test Cases:**
+
+
+**Implementation:**
+
+***
+
+
 1.	We first developed welcome page which displays our App logo with Name for 10s. We done this using new Handler().postDelayed method.
+
 2.	Then we created Login page which has three types of login.
 i)	Sign in through website credentials
 ii)	Sign in through Google
 iii)	Sign in through Facebook
+
 3.	OAuth part is done using google and facebook API’s
+
 4.	We also created Registration page where the user can give in his details .
+
 5.	In Registration page we are validating some points that is, is password and confirm password same, does provided mail-id is valid etc.
+
 6.	Then we are storing the details in Firebase.
+
 7.	After User Logging in he is directed to home page where we provided two buttons, one for recognizing the food ingredients and other for add the ingredients to list .
-Deployment:
-
-Welcome Page:
-Login Page:
-Fblogin:
-Give Permissions:
-Home Page:
-Registration Page:
-Git Hub Link: 
-Project Management:
-1.	Work Completed:
-•	Description
-	Created Welcome Page
-	Login Page
-	Registration Page
-	Designed Home Page
-•	Responsibility & Time Taken
-	Login Page           –      	Aashish Thota, Sumanth Sanakkayala(2 days)
-	Welcome Page      -  	Sumanth Sanakkayala(2 hours)
-	Registration Page -         Nikhil Sankha (2 days)
-	Home Page            -         Sai Teja (1 day)
 
 
+**Deployment:**
 
-Contribution:
-2.	Work To Be Completed:
-•	Description
-	Work on Add List Part
-	Gather Data for Training the classifier
-•	Responsibility 
-	Gather Data - Nikhil Sanka
-	Add List – Sai Teja
+***
+
+
+**Welcome Page:**
+
+
+**Login Page:**
+
+
+**Fblogin:**
+
+
+**Give Permissions:**
+
+
+**Home Page:**
+
+
+**Registration Page:**
+
+
+**Git Hub Link: **
+
+
+**Project Management:**
+
+***
+
+
+
+1.	**Work Completed:**
+
+  •	**Description**
+
+    	Created Welcome Page
+
+    	Login Page
+
+    	Registration Page
+
+    	Designed Home Page
+
+ •	**Responsibility & Time Taken**
+    
+    	Login Page         –     Aashish Thota, Sumanth Sanakkayala(2 days)
+    
+    	Welcome Page       -  	 Sumanth Sanakkayala(2 hours)
+
+    	Registration Page  -      Nikhil Sankha (2 days) 
+
+    	Home Page          -     Sai Teja (1 day)  
+
+
+
+**Contribution:**
+
+
+
+
+2.	**Work To Be Completed:**
+
+ •	**Description**
+
+   	Work on Add List Part
+
+   	Gather Data for Training the classifier
+
+ •	**Responsibility **
+   	Gather Data - Nikhil Sanka
+   	Add List – Sai Teja
 
