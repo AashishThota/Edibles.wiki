@@ -32,7 +32,11 @@ Existing Services/ REST API’s:
 
 •	Facebook OAuth Api
 
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/New%20folder/fblogin.PNG?raw=true)
+
 •	Google OAuth Api
+
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/New%20folder/googlesignin.PNG?raw=true)
 
 •	Google Firebase
 
@@ -57,6 +61,7 @@ Existing Services/ REST API’s:
 
 **Unit Test Cases:**
 
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/New%20folder/table.PNG?raw=true)
 
 **Implementation:**
 
@@ -88,23 +93,39 @@ iii)	Sign in through Facebook
 
 **Welcome Page:**
 
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/New%20folder/welcome.png?raw=true)
 
 **Login Page:**
 
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/New%20folder/loginp.png?raw=true)
 
 **Fblogin:**
 
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/New%20folder/fblo.png?raw=true)
 
 **Give Permissions:**
 
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/New%20folder/permission.png?raw=true)
 
 **Home Page:**
 
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/New%20folder/home.png?raw=true)
 
 **Registration Page:**
 
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/New%20folder/register.png?raw=true)
 
-**Git Hub Link: **
+**Git Hub Link:**
+
+
+**BurnDown Chart:**
+
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/New%20folder/burndown.PNG?raw=true)
+
+**ZenHub Issues:**
+
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/New%20folder/zenhub.PNG?raw=true)
+
 
 
 **Project Management:**
@@ -139,7 +160,7 @@ iii)	Sign in through Facebook
 
 **Contribution:**
 
-
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/New%20folder/contributors.PNG?raw=true)
 
 
 2.	**Work To Be Completed:**
@@ -151,6 +172,8 @@ iii)	Sign in through Facebook
    	Gather Data for Training the classifier
 
  •	**Responsibility**
+   
    	Gather Data - Nikhil Sanka
+   
    	Add List – Sai Teja
 
