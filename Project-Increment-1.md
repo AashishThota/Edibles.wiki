@@ -20,7 +20,7 @@
 **Class Id:** 58
 
 
-**Increment 1: **
+**Increment 1:**
 
 ***
 
@@ -147,7 +147,7 @@ iii)	Sign in through Facebook
 
    	Gather Data for Training the classifier
 
- •	**Responsibility **
+ •	**Responsibility**
    	Gather Data - Nikhil Sanka
    	Add List – Sai Teja
 
