@@ -192,3 +192,6 @@ iii)	Sign in through Facebook
 [Google OAuth](https://developers.google.com/identity/sign-in/android/sign-in)
 
 [Facebook OAuth](https://developers.facebook.com/docs/facebook-login/android/)
+
+**Video Link:**
+[video](https://youtu.be/SOsrHkMyfts)
