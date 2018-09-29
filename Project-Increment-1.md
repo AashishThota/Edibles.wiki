@@ -173,15 +173,15 @@ iii)	Sign in through Facebook
 
  •	**Description**
 
-   	Work on Add List Part
+    	Work on Add List Part
 
-   	Gather Data for Training the classifier
+    	Gather Data for Training the classifier
 
  •	**Responsibility**
    
-   	Gather Data - Nikhil Sanka
+    	Gather Data - Nikhil Sanka
    
-   	Add List – Sai Teja
+    	Add List – Sai Teja
 
 **References:**
 
