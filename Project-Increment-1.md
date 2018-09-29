@@ -31,8 +31,11 @@ The User should Login first to Use our application. He can even Login through hi
 Existing Services/ REST API’s:
 
 •	Facebook OAuth Api
+
 •	Google OAuth Api
+
 •	Google Firebase
+
 •	Android Studio framework
 
 **Detail Design of Features:**
