@@ -48,11 +48,15 @@ Existing Services/ REST API’s:
 
  **Architecture Diagram:**
 
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/New%20folder/Architecture%20Diagram.png?raw=true)
 
 **Class Diagram:**
 
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/New%20folder/ase%20project%20class%20diagram.jpg?raw=true)
 
 **Sequence Diagram:**
+
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/New%20folder/ase%20project%20sequence%20diagram.jpg?raw=true)
 
 
 **Testing:**
@@ -117,6 +121,8 @@ iii)	Sign in through Facebook
 
 **Git Hub Link:**
 
+[Source code](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/tree/master/ASEProject)
+
 
 **BurnDown Chart:**
 
@@ -177,3 +183,12 @@ iii)	Sign in through Facebook
    
    	Add List – Sai Teja
 
+**References:**
+
+***
+
+[Firebase Storage](https://www.youtube.com/watch?v=tJVBXCNtUuk)
+
+[Google OAuth](https://developers.google.com/identity/sign-in/android/sign-in)
+
+[Facebook OAuth](https://developers.facebook.com/docs/facebook-login/android/)
