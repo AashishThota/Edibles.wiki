@@ -27,18 +27,23 @@ In third Increment we have designed the user upload page where he can uplod his 
 ***
 
 **Architecture Diagram:**
-
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/New%20folder/Architecture%20Diagram.png?raw=true)
 
 **Class Diagram:**
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/ase%20project%20class%20diagram%20increment%203.jpg?raw=true)
+
 **Sequence Diagram:**
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/ase%20project%20sequence%20diagram%203.jpg?raw=true)
+
 **Use Case Diagram:**
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/us.PNG?raw=true)
 
 **Testing:**
 
 ***
 
 **Unit Test Cases:**
-
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/test.PNG?raw=true)
 
 
 **Implementation:**
@@ -70,44 +75,39 @@ In third Increment we have designed the user upload page where he can uplod his 
 ***
 
 **Login Page:** 
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/New%20folder/login.PNG?raw=true)
 
 **Home Page:**
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/Screenshot_20181202-154819.png?raw=true)
 
 **Scan Page :**
-
-**Capture Image:**
-
-**Result :**
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/Scanpage.JPG?raw=true)
 
 **List Page:**
-
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/Screenshot_20181202-161614.png?raw=true)
 
 
 **Recipe List Page:**
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/recipe.PNG?raw=true)
 
 **Main Recipe Page:** 
-
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/Screenshot_20181202-161320.png?raw=true)
 
 **Upload Page:** 
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/uploadpage.PNG?raw=true)
 
-
-
-
-
-
-
-
-
-
-
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/finalupload.PNG?raw=true)
 
 **Firebase Storage:** 
-
+![](https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/blob/master/firebase.PNG?raw=true)
 
 **Git Hub Link:** 
 
 ***
 Git Hub Code Link : https://github.com/AashishThota/CS5551_4MUSKETEERS_PROJECT/tree/master/ASEProject
+
+**Burndown Chart:**
+
 
 **Project Management:**
 
